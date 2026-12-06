@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:08:01Z",
+  "generated_at": "2026-12-06T02:59:06Z",
   "mes": "2026-12",
   "reunioes_franquia": 18,
   "reunioes_total": 84,
@@ -17,8 +17,8 @@
   },
   "contratos_por_dia": {},
   "funil_franquia": {
-    "Desconhecida": 1982,
-    "LEAD": 6,
+    "Desconhecida": 1981,
+    "LEAD": 7,
     "PRÉ-QUALIFICAÇÃO": 5,
     "EM ATENDIMENTO": 2,
     "NEGOCIAÇÃO": 1,
@@ -31,7 +31,7 @@
   "dias_uteis_decorridos": 4,
   "caixa_realizado": 800.0,
   "funil_sf": {
-    "LEAD": 6,
+    "LEAD": 7,
     "PRÉ-QUALIFICAÇÃO": 5,
     "EM ATENDIMENTO": 2,
     "NEGOCIAÇÃO": 1,
