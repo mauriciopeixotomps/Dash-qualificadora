@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T22:33:20Z",
+  "generated_at": "2026-12-14T10:27:13Z",
   "mes": "2026-12",
   "reunioes_franquia": 42,
   "reunioes_total": 203,
@@ -22,8 +22,8 @@
   },
   "contratos_por_dia": {},
   "funil_franquia": {
-    "Desconhecida": 1983,
-    "LEAD": 5,
+    "Desconhecida": 1981,
+    "LEAD": 7,
     "PRÉ-QUALIFICAÇÃO": 5,
     "EM ATENDIMENTO": 2,
     "NEGOCIAÇÃO": 1,
@@ -33,10 +33,10 @@
     "PROPOSTA": 1
   },
   "pipeline_id": 62,
-  "dias_uteis_decorridos": 9,
+  "dias_uteis_decorridos": 10,
   "caixa_realizado": 800.0,
   "funil_sf": {
-    "LEAD": 5,
+    "LEAD": 7,
     "PRÉ-QUALIFICAÇÃO": 5,
     "EM ATENDIMENTO": 2,
     "NEGOCIAÇÃO": 1,
