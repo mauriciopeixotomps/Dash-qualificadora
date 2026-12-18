@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T06:12:21Z",
+  "generated_at": "2026-12-18T13:38:26Z",
   "mes": "2026-12",
-  "reunioes_franquia": 59,
-  "reunioes_total": 272,
-  "reunioes_mes": 59,
+  "reunioes_franquia": 58,
+  "reunioes_total": 271,
+  "reunioes_mes": 58,
   "contratos_mes": 0,
   "franquias_vendidas": 7,
   "taxa_conversao_pct": 0.0,
@@ -20,7 +20,7 @@
     "2026-12-14": 2,
     "2026-12-15": 4,
     "2026-12-16": 7,
-    "2026-12-17": 4,
+    "2026-12-17": 3,
     "2026-12-25": 1,
     "2026-12-31": 1
   },
