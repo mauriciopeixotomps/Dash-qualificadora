@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T13:38:26Z",
+  "generated_at": "2026-12-18T18:38:59Z",
   "mes": "2026-12",
-  "reunioes_franquia": 58,
-  "reunioes_total": 271,
-  "reunioes_mes": 58,
+  "reunioes_franquia": 60,
+  "reunioes_total": 281,
+  "reunioes_mes": 60,
   "contratos_mes": 0,
-  "franquias_vendidas": 7,
+  "franquias_vendidas": 8,
   "taxa_conversao_pct": 0.0,
   "reunioes_por_dia": {
     "2026-12-01": 4,
@@ -21,13 +21,14 @@
     "2026-12-15": 4,
     "2026-12-16": 7,
     "2026-12-17": 3,
+    "2026-12-18": 2,
     "2026-12-25": 1,
     "2026-12-31": 1
   },
   "contratos_por_dia": {},
   "funil_franquia": {
-    "Desconhecida": 1990,
-    "PRÉ-QUALIFICAÇÃO": 3,
+    "Desconhecida": 1991,
+    "PRÉ-QUALIFICAÇÃO": 2,
     "LEAD": 2,
     "NEGOCIAÇÃO": 1,
     "MQL FRANQUIA": 1,
@@ -37,9 +38,9 @@
   },
   "pipeline_id": 62,
   "dias_uteis_decorridos": 14,
-  "caixa_realizado": 0.0,
+  "caixa_realizado": 35800.0,
   "funil_sf": {
-    "PRÉ-QUALIFICAÇÃO": 3,
+    "PRÉ-QUALIFICAÇÃO": 2,
     "LEAD": 2,
     "NEGOCIAÇÃO": 1,
     "MQL FRANQUIA": 1,
@@ -47,7 +48,7 @@
     "OPORTUNIDADE (FPQ RECEBIDA)": 1,
     "PROPOSTA": 1
   },
-  "up_franquias": 1,
+  "up_franquias": 2,
   "up_caixa": 0,
   "ups_completos": 0,
   "comissao_variavel": 0
