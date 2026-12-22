@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T05:21:51Z",
+  "generated_at": "2026-12-22T13:25:43Z",
   "mes": "2026-12",
-  "reunioes_franquia": 65,
-  "reunioes_total": 302,
-  "reunioes_mes": 65,
+  "reunioes_franquia": 66,
+  "reunioes_total": 304,
+  "reunioes_mes": 66,
   "contratos_mes": 0,
-  "franquias_vendidas": 10,
+  "franquias_vendidas": 11,
   "taxa_conversao_pct": 0.0,
   "reunioes_por_dia": {
     "2026-12-01": 4,
@@ -23,13 +23,14 @@
     "2026-12-17": 3,
     "2026-12-18": 3,
     "2026-12-21": 4,
+    "2026-12-22": 1,
     "2026-12-25": 1,
     "2026-12-31": 1
   },
   "contratos_por_dia": {},
   "funil_franquia": {
-    "Desconhecida": 1991,
-    "LEAD": 2,
+    "Desconhecida": 1990,
+    "LEAD": 3,
     "NEGOCIAÇÃO": 1,
     "MQL FRANQUIA": 1,
     "OPORTUNIDADE QUENTE (CC2 AGENDADA)": 1,
@@ -41,7 +42,7 @@
   "dias_uteis_decorridos": 16,
   "caixa_realizado": 35800.0,
   "funil_sf": {
-    "LEAD": 2,
+    "LEAD": 3,
     "NEGOCIAÇÃO": 1,
     "MQL FRANQUIA": 1,
     "OPORTUNIDADE QUENTE (CC2 AGENDADA)": 1,
