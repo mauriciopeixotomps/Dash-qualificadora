@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:07:51Z",
+  "generated_at": "2026-12-24T21:50:46Z",
   "mes": "2026-12",
   "reunioes_franquia": 73,
   "reunioes_total": 339,
@@ -30,8 +30,8 @@
   },
   "contratos_por_dia": {},
   "funil_franquia": {
-    "Desconhecida": 1987,
-    "LEAD": 3,
+    "Desconhecida": 1986,
+    "LEAD": 4,
     "NEGOCIAÇÃO": 1,
     "MQL FRANQUIA": 1,
     "OPORTUNIDADE QUENTE (CC2 AGENDADA)": 1,
@@ -43,7 +43,7 @@
   "dias_uteis_decorridos": 18,
   "caixa_realizado": 85800.0,
   "funil_sf": {
-    "LEAD": 3,
+    "LEAD": 4,
     "NEGOCIAÇÃO": 1,
     "MQL FRANQUIA": 1,
     "OPORTUNIDADE QUENTE (CC2 AGENDADA)": 1,
