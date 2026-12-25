@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:50:46Z",
+  "generated_at": "2026-12-25T02:09:24Z",
   "mes": "2026-12",
   "reunioes_franquia": 73,
   "reunioes_total": 339,
@@ -40,7 +40,7 @@
     "PROPOSTA": 1
   },
   "pipeline_id": 62,
-  "dias_uteis_decorridos": 18,
+  "dias_uteis_decorridos": 19,
   "caixa_realizado": 85800.0,
   "funil_sf": {
     "LEAD": 4,
