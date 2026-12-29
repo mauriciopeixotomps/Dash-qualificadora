@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:30:05Z",
+  "generated_at": "2026-12-29T12:01:27Z",
   "mes": "2026-12",
   "reunioes_franquia": 75,
   "reunioes_total": 345,
@@ -44,7 +44,7 @@
   "dias_uteis_decorridos": 21,
   "caixa_realizado": 85800.0,
   "funil_sf": {
-    "LEAD": 5,
+    "LEAD": 4,
     "PRÉ-QUALIFICAÇÃO": 9,
     "NEGOCIAÇÃO": 1,
     "MQL FRANQUIA": 1,
