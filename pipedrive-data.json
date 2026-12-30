@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T19:45:33Z",
+  "generated_at": "2026-12-30T01:12:02Z",
   "mes": "2026-12",
   "reunioes_franquia": 75,
-  "reunioes_total": 361,
+  "reunioes_total": 362,
   "reunioes_mes": 75,
   "contratos_mes": 0,
   "franquias_vendidas": 11,
@@ -31,9 +31,9 @@
   },
   "contratos_por_dia": {},
   "funil_franquia": {
-    "Desconhecida": 1981,
-    "LEAD": 3,
+    "Desconhecida": 1982,
     "PRÉ-QUALIFICAÇÃO": 11,
+    "LEAD": 2,
     "NEGOCIAÇÃO": 1,
     "MQL FRANQUIA": 1,
     "OPORTUNIDADE QUENTE (CC2 AGENDADA)": 1,
@@ -41,11 +41,11 @@
     "PROPOSTA": 1
   },
   "pipeline_id": 62,
-  "dias_uteis_decorridos": 21,
+  "dias_uteis_decorridos": 22,
   "caixa_realizado": 85800.0,
   "funil_sf": {
-    "LEAD": 3,
     "PRÉ-QUALIFICAÇÃO": 11,
+    "LEAD": 2,
     "NEGOCIAÇÃO": 1,
     "MQL FRANQUIA": 1,
     "OPORTUNIDADE QUENTE (CC2 AGENDADA)": 1,
