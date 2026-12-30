@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T08:59:32Z",
+  "generated_at": "2026-12-30T16:52:02Z",
   "mes": "2026-12",
   "reunioes_franquia": 75,
-  "reunioes_total": 362,
+  "reunioes_total": 363,
   "reunioes_mes": 75,
   "contratos_mes": 0,
   "franquias_vendidas": 11,
@@ -31,8 +31,8 @@
   },
   "contratos_por_dia": {},
   "funil_franquia": {
-    "Desconhecida": 1980,
-    "PRÉ-QUALIFICAÇÃO": 11,
+    "Desconhecida": 1979,
+    "PRÉ-QUALIFICAÇÃO": 12,
     "LEAD": 4,
     "NEGOCIAÇÃO": 1,
     "MQL FRANQUIA": 1,
@@ -44,7 +44,7 @@
   "dias_uteis_decorridos": 22,
   "caixa_realizado": 85800.0,
   "funil_sf": {
-    "PRÉ-QUALIFICAÇÃO": 11,
+    "PRÉ-QUALIFICAÇÃO": 12,
     "LEAD": 4,
     "NEGOCIAÇÃO": 1,
     "MQL FRANQUIA": 1,
